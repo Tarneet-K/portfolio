@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hospital Triage App – Tarneet Kaur</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared header -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-block">
+        <h1>Tarneet Kaur</h1>
+        <p>Hospital Triage App · Technical Documentation</p>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Portfolio Home</a>
+        <a href="yatzy.html">Yatzy Game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="card">
+      <h2 class="page-heading">Hospital Triage App</h2>
+      <p class="page-subheading">
+        Full-stack emergency waitlist application where patients submit injury details
+        and triage staff manage priorities, rooms, and queue order.
+      </p>
+
+      <div class="tag-group">
+        <span class="meta-tag">Node.js &amp; Express</span>
+        <span class="meta-tag">PostgreSQL</span>
+        <span class="meta-tag">REST API</span>
+        <span class="meta-tag">HTML / CSS / JS</span>
+      </div>
+
+      <div class="back-row">
+        <a href="index.html">← Back to portfolio</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Project Overview</h2>
+      <p class="muted">
+        The Hospital Triage App helps manage patients in an emergency room. Patients use
+        a simple form to submit their injury type and pain level. Triage staff see a
+        full queue of patients, assign priority levels and rooms, and remove patients
+        once treatment is completed. The application combines a browser-based UI with a
+        Node.js backend and persistent PostgreSQL database.
+      </p>
+    </section>
+
+    <section class="card split split--2">
+      <div>
+        <h2 class="section-title">Database &amp; Data Model</h2>
+        <ul class="bullet-list">
+          <li><strong>patients:</strong> stores patient details, injury, pain level, arrival time, priority, and room.</li>
+          <li><strong>priorities:</strong> defines triage levels (Low, Medium, High, Critical) with colours and approximate times.</li>
+          <li><strong>rooms:</strong> stores room names, assigned doctors, and occupancy status.</li>
+          <li>Foreign keys connect <code>patients.priority_id</code> → <code>priorities.priority_id</code>
+              and <code>patients.room_id</code> → <code>rooms.room_id</code>.</li>
+          <li>DDL statements were used to define tables, keys, and constraints; DML statements to insert seed data.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="section-title">Backend &amp; API</h2>
+        <ul class="bullet-list">
+          <li>Built with <strong>Node.js</strong> and <strong>Express</strong>.</li>
+          <li>Uses <strong>pg</strong> library to connect to PostgreSQL.</li>
+          <li>REST endpoints:
+            <ul class="bullet-list">
+              <li><code>GET /api/patients</code> – list all patients with priority and room details.</li>
+              <li><code>POST /api/patients</code> – create a new patient entry from the public form.</li>
+              <li><code>PATCH /api/patients/:id</code> – update priority or room for a patient.</li>
+              <li><code>DELETE /api/patients/:id</code> – remove a patient from the queue.</li>
+              <li><code>GET /api/priorities</code> and <code>GET /api/rooms</code> – support admin dropdowns.</li>
+            </ul>
+          </li>
+          <li><strong>Postman</strong> was used to test API responses before connecting the frontend.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card split split--2">
+      <div>
+        <h2 class="section-title">Frontend &amp; UI</h2>
+        <ul class="bullet-list">
+          <li><strong>Patient page:</strong> form for name, injury type, pain level, and optional details.</li>
+          <li><strong>Admin page:</strong> table view of the full queue, with columns for injury, pain, priority, room, and arrival time.</li>
+          <li>Colour-coded badges show Low, Medium, High, and Critical priorities using the design system palette.</li>
+          <li>JavaScript fetch calls are used to submit patient data and refresh the admin queue.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="section-title">Highlights &amp; Challenges</h2>
+        <ul class="bullet-list">
+          <li>Implemented asynchronous operations with <code>async/await</code> to keep the UI responsive.</li>
+          <li>Ensured database integrity using proper foreign keys and constraints.</li>
+          <li>Debugged real errors involving NOT NULL constraints and default values while integrating the existing lab database.</li>
+          <li>Kept the UI consistent with the design system from earlier portfolio deliverables, while making it suitable for a medical context.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Related Technologies Learned</h2>
+      <ul class="bullet-list">
+        <li><strong>RDBMS concepts:</strong> understanding ACID, transactions, and how to avoid inconsistent data.</li>
+        <li><strong>HTTP &amp; REST:</strong> mapping CRUD operations to meaningful endpoints.</li>
+        <li><strong>Error handling:</strong> surfacing server issues in a user-friendly way on the client.</li>
+        <li><strong>Version control:</strong> using Git branches for different lab and assignment phases.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,397 @@
+/* ================================
+   Global Theme & Resets
+   ================================ */
+
+:root {
+  --bg: #020617;           /* page background */
+  --surface: #0b1220;      /* card background */
+  --surface-soft: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #60a5fa;       /* calm blue accent */
+  --accent-soft: rgba(96, 165, 250, 0.12);
+  --border: #1f2937;
+  --radius-lg: 18px;
+  --radius-sm: 10px;
+  --shadow-soft: 0 18px 45px rgba(0, 0, 0, 0.55);
+  --max-width: 960px;
+  --space: clamp(18px, 2.5vw, 28px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background:
+    radial-gradient(circle at top, #1f2937 0, #020617 52%),
+    radial-gradient(circle at bottom, #020617 0, #020617 100%);
+  color: var(--text);
+}
+
+/* ================================
+   Layout Shell
+   ================================ */
+
+.page-shell {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: calc(var(--space) * 1.2) var(--space) var(--space);
+}
+
+/* ================================
+   Header & Navigation
+   ================================ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: linear-gradient(to bottom, rgba(2, 6, 23, 0.96), transparent);
+  backdrop-filter: blur(16px);
+}
+
+.site-header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 14px var(--space) 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-block h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 650;
+  letter-spacing: 0.03em;
+}
+
+.brand-block p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--muted);
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  color: var(--text);
+  border-color: var(--border);
+  background-color: rgba(15, 23, 42, 0.8);
+  outline: none;
+}
+
+/* ================================
+   Common Components
+   ================================ */
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space);
+}
+
+.card + .card {
+  margin-top: var(--space);
+}
+
+.section-title {
+  margin: 0 0 10px;
+  font-size: 20px;
+  letter-spacing: 0.03em;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--muted);
+}
+
+.chip--accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: rgba(96, 165, 250, 0.35);
+}
+
+/* Lists */
+
+.inline-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.inline-list li + li {
+  margin-top: 4px;
+}
+
+.bullet-list {
+  padding-left: 18px;
+  margin: 6px 0 0;
+}
+
+.bullet-list li + li {
+  margin-top: 4px;
+}
+
+/* Layout helper for two-column sections on desktop */
+
+.split {
+  display: grid;
+  gap: var(--space);
+}
+
+.split--2 {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+}
+
+/* ================================
+   Index / Resume Page
+   ================================ */
+
+.hero {
+  text-align: center;
+  margin-bottom: var(--space);
+}
+
+.hero h2 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.contact-row {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.contact-row a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.contact-row a:hover {
+  text-decoration: underline;
+}
+
+/* Skill badges */
+
+.skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.skill-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+/* Project cards on index */
+
+.project-summary {
+  border-radius: var(--radius-lg);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  padding: 14px 14px 16px;
+}
+
+.project-summary + .project-summary {
+  margin-top: 10px;
+}
+
+.project-summary h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+}
+
+.project-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.project-summary p {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-link {
+  font-size: 13px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.btn-link:hover {
+  background: var(--accent-soft);
+  border-color: rgba(96, 165, 250, 0.5);
+}
+
+/* ================================
+   Project Detail Pages
+   (Yatzy / Hospital Triage)
+   ================================ */
+
+.page-heading {
+  margin-bottom: 6px;
+  font-size: 24px;
+}
+
+.page-subheading {
+  margin: 0 0 14px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.meta-tag {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  padding: 3px 9px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Back link */
+
+.back-row {
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+.back-row a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.back-row a:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   Responsive
+   ================================ */
+
+@media (max-width: 768px) {
+  .site-header-inner {
+    padding-inline: 16px;
+  }
+
+  .page-shell {
+    padding-inline: 16px;
+  }
+
+  .split--2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* Fix anchor scrolling so headers aren't hidden behind sticky nav */
+section[id] {
+  scroll-margin-top: 110px; /* adjust if header height changes */
+}
+/* Work experience layout */
+.job-entry {
+  padding-block: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.job-entry:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.job-title {
+  font-weight: 600;
+}
+
+.job-meta {
+  font-style: italic;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Fix anchor scrolling so headers aren't hidden behind sticky nav */
+section[id] {
+  scroll-margin-top: 110px; /* adjust if header height changes */
+}

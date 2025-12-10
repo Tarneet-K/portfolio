@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tarneet Kaur – Web Development Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared header -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-block">
+        <h1>Tarneet Kaur</h1>
+      <p>Business Systems Development · Web &amp; Database Development</p>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#summary">Summary</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#technologies">Technologies</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <!-- Hero / summary -->
+    <section class="card hero" id="summary">
+      <h2>Student Portfolio</h2>
+      <p>
+        Bachelor of Technology – Business Systems Development student at
+        Algonquin College, focusing on full-stack web development, databases,
+        and building clean, user-friendly applications.
+      </p>
+      <div class="contact-row">
+        <span>Ottawa, ON</span>
+        <span>•</span>
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+        <span>•</span>
+        <a href="https://github.com/your-github" target="_blank">github.com/your-github</a>
+      </div>
+    </section>
+
+    <!-- Skills + Education -->
+    <section class="split split--2" id="skills">
+      <!-- Technical + Soft skills -->
+      <section class="card">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skill-grid">
+          <span class="skill-pill">Java</span>
+          <span class="skill-pill">HTML</span>
+          <span class="skill-pill">CSS</span>
+          <span class="skill-pill">JavaScript (basic)</span>
+          <span class="skill-pill">MySQL</span>
+          <span class="skill-pill">Git &amp; GitHub</span>
+          <span class="skill-pill">VS Code</span>
+          <span class="skill-pill">MySQL Workbench</span>
+        </div>
+
+        <h3 style="margin-top:18px; margin-bottom:6px;">Soft Skills</h3>
+        <ul class="bullet-list">
+          <li>Attention to detail &amp; accuracy</li>
+          <li>Communication &amp; teamwork</li>
+          <li>Calm under pressure; fast learner</li>
+          <li>Multilingual: English, Hindi, Punjabi (fluent); French (intermediate)</li>
+        </ul>
+      </section>
+
+      <!-- Education -->
+      <section class="card">
+        <h2 class="section-title">Education</h2>
+        <ul class="inline-list">
+          <li>
+            <strong>Bachelor of Technology – Business Systems Development</strong><br />
+            <span class="muted">Algonquin College · Ottawa, ON</span>
+          </li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="card" id="experience">
+      <h2 class="section-title">Work Experience</h2>
+
+      <div class="job-entry">
+        <div class="job-header">
+          <span class="job-title">Kitchen Team Member</span>
+          <span class="job-meta">Pizza Hut, Embrun · Oct 2024 – Present</span>
+        </div>
+        <ul class="bullet-list">
+          <li>Ensured food quality and safety while working efficiently during peak hours.</li>
+          <li>Collaborated with team to streamline prep and service.</li>
+          <li>Monitored and restocked inventory to support daily operations.</li>
+        </ul>
+      </div>
+
+      <div class="job-entry">
+        <div class="job-header">
+          <span class="job-title">Cashier</span>
+          <span class="job-meta">Shawarma Palace, Embrun · Nov 2024 – Present</span>
+        </div>
+        <ul class="bullet-list">
+          <li>Delivered excellent customer service and processed transactions accurately.</li>
+          <li>Assisted with upselling and maintained a clean, welcoming storefront.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects overview -->
+    <section class="card" id="projects">
+      <h2 class="section-title">Highlighted Projects</h2>
+
+      <article class="project-summary">
+        <h3>Hospital Triage App</h3>
+        <div class="project-meta">Full-stack web application · Assignment 3</div>
+        <p class="muted">
+          Colour-coded emergency waitlist app where patients submit injuries and
+          triage staff manage priorities, rooms, and queue order using a Node.js
+          backend and PostgreSQL database.
+        </p>
+        <div class="project-links">
+          <a href="hospital-triage.html" class="btn-link">View Hospital Triage details</a>
+        </div>
+      </article>
+
+      <article class="project-summary">
+        <h3>Yatzy Single-Player Game</h3>
+        <div class="project-meta">Browser-based game · Assignment 2</div>
+        <p class="muted">
+          Interactive dice game with roll / hold logic, score categories, and a
+          clean UI. Implemented game rules in JavaScript and used Node/Express to
+          serve the application.
+        </p>
+        <div class="project-links">
+          <a href="yatzy.html" class="btn-link">View Yatzy details</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Other technologies section -->
+    <section class="card" id="technologies">
+      <h2 class="section-title">Other Technologies &amp; Concepts</h2>
+      <p class="muted">
+        Beyond these two main projects, this course also covered several important
+        web and database concepts:
+      </p>
+      <ul class="bullet-list">
+        <li><strong>RDBMS &amp; SQL:</strong> DDL/DML, joins, primary/foreign keys, and constraints.</li>
+        <li><strong>ACID &amp; Transactions:</strong> ensuring data integrity when updating records.</li>
+        <li><strong>RESTful HTTP APIs:</strong> designing clear endpoints and working with JSON.</li>
+        <li><strong>Asynchronous JavaScript:</strong> using <code>fetch</code> and <code>async/await</code> for non-blocking calls.</li>
+        <li><strong>Postman:</strong> testing and validating API responses before connecting the UI.</li>
+        <li><strong>Responsive Layouts:</strong> using Flexbox and CSS grid to support multiple screen sizes.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
