@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Yatzy Game – Tarneet Kaur</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared header -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="brand-block">
+        <h1>Tarneet Kaur</h1>
+        <p>Yatzy Game · Technical Documentation</p>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Portfolio Home</a>
+        <a href="hospital-triage.html">Hospital Triage</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="card">
+      <h2 class="page-heading">Yatzy Single-Player Game</h2>
+      <p class="page-subheading">
+        Browser-based implementation of the classic Yatzy dice game, built during
+        Web Development Assignments 1 and 2.
+      </p>
+
+      <div class="tag-group">
+        <span class="meta-tag">HTML / CSS / JavaScript</span>
+        <span class="meta-tag">Node.js &amp; Express</span>
+        <span class="meta-tag">REST API</span>
+        <span class="meta-tag">DOM Manipulation</span>
+      </div>
+
+      <div class="back-row">
+        <a href="index.html">← Back to portfolio</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Project Overview</h2>
+      <p class="muted">
+        The Yatzy game is a single-player browser application where the player rolls
+        five dice, chooses which dice to keep (hold), and selects scoring categories
+        such as Ones, Twos, Full House, and Yatzy. The goal is to maximize the total
+        score using a limited number of rolls per turn.
+      </p>
+    </section>
+
+    <section class="card split split--2">
+      <div>
+        <h2 class="section-title">Technologies Used</h2>
+        <ul class="bullet-list">
+          <li><strong>HTML5:</strong> semantic structure for the game UI (dice area, controls, scoreboard).</li>
+          <li><strong>CSS3:</strong> layout, spacing, and hover states for buttons and score cells.</li>
+          <li><strong>JavaScript:</strong> core game logic including rolls, holds, and scoring.</li>
+          <li><strong>Node.js &amp; Express:</strong> used as the server to host static files and handle API routes.</li>
+          <li><strong>Git &amp; GitHub:</strong> version control, commits, and branching for Assignment 1/2 changes.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="section-title">Architecture &amp; Flow</h2>
+        <ul class="bullet-list">
+          <li>UI updated through DOM manipulation: dice faces are rendered based on an array of values.</li>
+          <li>Roll button triggers new random values for all non-held dice.</li>
+          <li>Scoreboard tracks whether each category has already been used.</li>
+          <li>Game state (dice, roll count, used categories) is kept in JavaScript objects/arrays.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Key Features</h2>
+      <ul class="bullet-list">
+        <li>Three-roll system with the ability to hold or release individual dice.</li>
+        <li>Visual feedback on which dice are held and which scoring categories are available.</li>
+        <li>Validation preventing the same category from being scored twice.</li>
+        <li>Clear separation between UI (HTML/CSS) and logic (JavaScript functions).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Highlights &amp; What I Learned</h2>
+      <ul class="bullet-list">
+        <li>How to manage game state and user interactions using plain JavaScript.</li>
+        <li>How to structure a small web project with separate HTML, CSS, JS, and server files.</li>
+        <li>Improved understanding of controlling the DOM, handling click events, and updating classes based on state.</li>
+        <li>Using Express to serve the game and keep the project organized in a Node.js environment.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
